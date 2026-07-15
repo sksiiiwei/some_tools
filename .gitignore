@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Enviroment
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# Distributions
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+scan_results/
+*.pcap
+*.pcapng
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
