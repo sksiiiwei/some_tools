@@ -109,10 +109,10 @@ def main():
     validate_interface(args.interface)
     
     if args.ip_spoof:
+        validate_ip(args.ip_spoof)
         confirm = input(f"[!] Вы указали --ip-spoof {args.ip_spoof}. Это активное воздействие на ARP-кэш сети, а не пассивное сканирование. Продолжить? (y/n): ")
         if confirm.lower() != "y":
-                sys.exit(0)
-        validate_ip(args.ip_spoof)
+            sys.exit(0)
 
     # Запуск сканирования
     try:
